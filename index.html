@@ -559,7 +559,7 @@ html { scroll-behavior: smooth; }
 }
 
 /* A abertura era uma grade de três colunas com duas frases e um vazio à
-   esquerda. Saíram a linha dos nove clientes e a frase que apontava para ela,
+   esquerda. Saíram a linha dos clientes e a frase que apontava para ela,
    então a grade perdeu a razão de existir: sobrou um bloco só.
    Agora é uma escada encostada na margem esquerda, alinhada com o título:
    afirmação, explicação, ação. */
@@ -775,14 +775,14 @@ html { scroll-behavior: smooth; }
 /* a faixa agora dá a volta: as duas pontas esmaecem sempre, porque nunca
    existe começo nem fim */
 .trilho:focus-visible { outline: 2px solid var(--bronze); outline-offset: 4px; border-radius: 6px; }
-.trilho.arrastando { cursor: grabbing; }
+.trilho.arrastando { cursor: grabbing; user-select: none; -webkit-user-select: none; }
 .trilho.arrastando a { pointer-events: none; }
 
 .obras {
   display: flex;
   width: max-content;
   gap: var(--gap);
-  /* inteiro de propósito: o período da volta é nove vezes (card + vão), e com
+  /* inteiro de propósito: o período da volta é um card + vão vezes o número de cards, e com
      valor quebrado a emenda cai meio pixel fora e cintila. Navegador sem
      round() ignora a linha e fica com a de cima. */
   gap: round(var(--gap), 1px);
@@ -1271,8 +1271,8 @@ html { scroll-behavior: smooth; }
     </div>
 
     <div class="abertura__rodape" data-entra style="--atraso: 380ms">
-      <!-- A linha com os nove nomes saiu daqui para a abertura respirar. Os
-           nove sites continuam clicáveis nas capturas da seção Trabalhos. -->
+      <!-- A linha com os nomes saiu daqui para a abertura respirar. Os
+           sites continuam clicáveis nas capturas da seção Trabalhos. -->
       <a class="pilula" href="#contato">
         <span class="pilula__texto">Agendar conversa</span>
         <span class="pilula__seta" aria-hidden="true">
@@ -1366,7 +1366,7 @@ html { scroll-behavior: smooth; }
       </article>
 
       <article class="obra">
-        <a class="obra__moldura" href="https://valmirdasilva.github.io/portfolio/buriti-garden-main/index.html" target="_blank" rel="noopener">
+        <a class="obra__moldura" href="clientes/buriti-garden/" target="_blank" rel="noopener">
           <img src="img/buriti-garden.jpg" alt="Página inicial do site do Residencial Buriti Garden Premium" width="1440" height="900" loading="lazy" decoding="async">
         </a>
         <h3 class="obra__nome">Buriti Garden</h3>
@@ -1398,7 +1398,15 @@ html { scroll-behavior: smooth; }
       </article>
 
       <article class="obra">
-        <a class="obra__moldura" href="https://valmirdasilva.github.io/portfolio/Daniela-dalberto-main/index.html" target="_blank" rel="noopener">
+        <a class="obra__moldura" href="https://logueirostone.com.br/" target="_blank" rel="noopener">
+          <img src="img/lohgueiro-stone.jpg" alt="Página inicial do site da Lohgueiro Stone" width="1440" height="900" loading="lazy" decoding="async">
+        </a>
+        <h3 class="obra__nome">Lohgueiro Stone</h3>
+        <p class="obra__meta">Marmoraria em Cachoeirinha — catálogo de chapas e visita à loja</p>
+      </article>
+
+      <article class="obra">
+        <a class="obra__moldura" href="clientes/daniela-dalberto/" target="_blank" rel="noopener">
           <img src="img/daniela-dalberto.jpg" alt="Página inicial do site da advogada Daniela Dalberto" width="1440" height="900" loading="lazy" decoding="async">
         </a>
         <h3 class="obra__nome">Daniela Dalberto</h3>
@@ -1406,7 +1414,7 @@ html { scroll-behavior: smooth; }
       </article>
 
       <article class="obra">
-        <a class="obra__moldura" href="https://valmirdasilva.github.io/portfolio/Carolina-Guaragna-main/index.html" target="_blank" rel="noopener">
+        <a class="obra__moldura" href="clientes/carolina-guaragna/" target="_blank" rel="noopener">
           <img src="img/carolina-guaragna.jpg" alt="Página inicial do site de Carolina Guaragna" width="1440" height="900" loading="lazy" decoding="async">
         </a>
         <h3 class="obra__nome">Carolina Guaragna</h3>
@@ -1414,7 +1422,7 @@ html { scroll-behavior: smooth; }
       </article>
 
       <article class="obra">
-        <a class="obra__moldura" href="https://valmirdasilva.github.io/portfolio/cleo-ribeiro-main/index.html" target="_blank" rel="noopener">
+        <a class="obra__moldura" href="clientes/cleo-ribeiro/" target="_blank" rel="noopener">
           <img src="img/cleo-ribeiro.jpg" alt="Página inicial do site de Cleo Ribeiro" width="1440" height="900" loading="lazy" decoding="async">
         </a>
         <h3 class="obra__nome">Cleo Ribeiro</h3>
@@ -1422,7 +1430,7 @@ html { scroll-behavior: smooth; }
       </article>
 
       <article class="obra">
-        <a class="obra__moldura" href="https://valmirdasilva.github.io/portfolio/formato-contabil-main/index.html" target="_blank" rel="noopener">
+        <a class="obra__moldura" href="clientes/formato-contabil/" target="_blank" rel="noopener">
           <img src="img/formato-contabil.jpg" alt="Página inicial do site da Formato Contábil" width="1440" height="900" loading="lazy" decoding="async">
         </a>
         <h3 class="obra__nome">Formato Contábil</h3>
@@ -1468,7 +1476,7 @@ html { scroll-behavior: smooth; }
   <section class="escura" aria-labelledby="h-contagem">
     <div class="wrap faixa">
       <div>
-        <h2 class="titulo" id="h-contagem" data-sobe>Nove marcas que saíram do genérico</h2>
+        <h2 class="titulo" id="h-contagem" data-sobe>Dez marcas que saíram do genérico</h2>
         <a class="pilula pilula--inv" href="#contato" style="margin-top: clamp(28px, 4vw, 44px)">
           <span class="pilula__texto">Começar o seu</span>
           <span class="pilula__seta" aria-hidden="true">
@@ -1477,7 +1485,7 @@ html { scroll-behavior: smooth; }
         </a>
       </div>
       <div>
-        <p class="faixa__numero" data-contar="9">09</p>
+        <p class="faixa__numero" data-contar="10">10</p>
         <p class="faixa__nota">negócios no ar, do site à gestão de tráfego, todos clicáveis nesta página.</p>
       </div>
     </div>
@@ -1494,6 +1502,7 @@ html { scroll-behavior: smooth; }
           <span class="marquise__item">ÚNICCO Senior Living</span><span class="marquise__item marquise__ponto">●</span>
           <span class="marquise__item">Horizon Clube</span><span class="marquise__item marquise__ponto">●</span>
           <span class="marquise__item">Bosque Wellness Living</span><span class="marquise__item marquise__ponto">●</span>
+          <span class="marquise__item">Lohgueiro Stone</span><span class="marquise__item marquise__ponto">●</span>
         </div>
         <div class="marquise__grupo" aria-hidden="true">
           <span class="marquise__item">Dal Ri</span><span class="marquise__item marquise__ponto">●</span>
@@ -1505,6 +1514,7 @@ html { scroll-behavior: smooth; }
           <span class="marquise__item">ÚNICCO Senior Living</span><span class="marquise__item marquise__ponto">●</span>
           <span class="marquise__item">Horizon Clube</span><span class="marquise__item marquise__ponto">●</span>
           <span class="marquise__item">Bosque Wellness Living</span><span class="marquise__item marquise__ponto">●</span>
+          <span class="marquise__item">Lohgueiro Stone</span><span class="marquise__item marquise__ponto">●</span>
         </div>
       </div>
     </div>
@@ -1538,7 +1548,7 @@ html { scroll-behavior: smooth; }
 
       <div class="sobre__pe">
         <div class="marcas">
-          <span class="marca-item">9 negócios no ar</span>
+          <span class="marca-item">10 negócios no ar</span>
           <span class="marca-item">dev + design</span>
           <span class="marca-item">Novo Hamburgo / RS</span>
         </div>
@@ -1948,16 +1958,20 @@ html { scroll-behavior: smooth; }
     /* arrasto com o mouse: o dedo já rola sozinho, o ponteiro não */
     var pegou = false, x0 = 0, esq0 = 0, andou = 0;
 
+    /* Sem setPointerCapture, de propósito. Com a captura ligada o navegador
+       entrega o clique seguinte ao .trilho, e não à âncora do card: no desktop
+       o projeto nunca abria, só no toque, que sai antes por pointerType. O
+       arrasto escuta a janela, o que dá o mesmo alcance de ponteiro para fora
+       do elemento sem mexer no alvo do clique. */
     trilho.addEventListener('pointerdown', function (e) {
-      if (e.pointerType === 'touch') return;
+      if (e.pointerType === 'touch' || e.button !== 0) return;
       pegou = true; andou = 0;
       x0 = e.clientX;
       esq0 = trilho.scrollLeft;
       motivos.arrasto = true; conferirPausa();
-      trilho.setPointerCapture(e.pointerId);
     });
 
-    trilho.addEventListener('pointermove', function (e) {
+    window.addEventListener('pointermove', function (e) {
       if (!pegou) return;
       var d = e.clientX - x0;
       if (Math.abs(d) > 4) {
@@ -1969,20 +1983,23 @@ html { scroll-behavior: smooth; }
       levarPara(esq0 - d);
     });
 
-    var soltar = function (e) {
+    var soltar = function () {
       if (!pegou) return;
       pegou = false;
       motivos.arrasto = false; conferirPausa();
-      try { trilho.releasePointerCapture(e.pointerId); } catch (err) {}
-      /* o clique só é engolido se foi arrasto mesmo, senão o card não abre */
-      if (andou > 6) {
-        setTimeout(function () { trilho.classList.remove('arrastando'); }, 0);
-      } else {
-        trilho.classList.remove('arrastando');
-      }
+      trilho.classList.remove('arrastando');
     };
-    trilho.addEventListener('pointerup', soltar);
-    trilho.addEventListener('pointercancel', soltar);
+    window.addEventListener('pointerup', soltar);
+    window.addEventListener('pointercancel', soltar);
+
+    /* o clique só é engolido se foi arrasto mesmo, senão o card não abre.
+       Na fase de captura, antes de a âncora ver o evento; 'andou' zera aqui e
+       em todo pointerdown, para um arrasto que terminou fora da faixa não
+       deixar o próximo clique legítimo pendurado. */
+    trilho.addEventListener('click', function (e) {
+      if (andou > 6) { e.preventDefault(); e.stopPropagation(); }
+      andou = 0;
+    }, true);
   })();
 
   /* ---------- 4. o cursor: um ponto e um anel que persegue ---------- */

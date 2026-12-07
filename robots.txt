@@ -1,4 +1,7 @@
 User-agent: *
 Allow: /
+# as cópias dos sites de clientes ficam no ar só como portfólio clicável.
+# Fora do índice: não concorrem no Google com o domínio próprio do cliente.
+Disallow: /clientes/
 
 Sitemap: https://vexil.company/sitemap.xml
